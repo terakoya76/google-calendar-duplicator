@@ -5,7 +5,7 @@
     "@types/google-apps-script": "^2.0.18"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.4",
+    "@biomejs/biome": "^2.6.9",
     "@types/node": "^26.6.11",
     "typescript": "^7.0.2",
     "vite": "~8.2.4",
