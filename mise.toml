@@ -1,6 +1,6 @@
 [tools]
 node = "26"
-"npm:pnpm" = "12.18.0"
+pnpm = "12.29.0"
 "npm:@google/clasp" = "3.4.1"
 
 "aqua:suzuki-shunsuke/pinact" = "5.0.2"
